@@ -1,7 +1,3 @@
-name = "Jesserie Alqueza"
-section = "CIT 511-IT32S1"
-goal = "to learn more about web development"
-
-print("Name:", name)
-print("Section:", section)
-print("Goal:", goal)
+print("Name: Jesserie Alqueza")
+print("Section: CIT 511-IT32S1")
+print("Goal: My goal is to learn Python and improve my programming skills.")
